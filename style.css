@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #000000;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#fluid-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+.overlay {
+  position: fixed;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: rgba(255, 255, 255, 0.85);
+  pointer-events: none; /* Taaki text ke upar bhi mouse fluid kaam kare */
+  user-select: none;
+  z-index: 10;
+}
+
+.overlay h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+.overlay p {
+  font-size: 0.9rem;
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.55);
+}
